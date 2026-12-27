@@ -1,49 +1,51 @@
 # All features
 
-What you can do on each page of Job Finder.
+What you can do on each page of RoboJob 1.2.0 for Windows.
 
 ## Home
 
-- **Search.** Type a job, a place and a country, or start from your CV.
+- **Search.** Type a job, a place and a country, build a saved search or start from your CV. Review suggestions before running a search.
 - **New matches.** See what is new since your last visit.
 - **Reminders.** Interviews, follow-ups and tasks that need you.
-- **Saved searches.** Keep a search and run it at the times you choose, while the app is open.
+- **Saved searches.** Keep a search and schedule it for when the app is open.
 
-## Decide
+## Search
 
-- **Score.** Every job has a score and the reason for it.
-- **Requirements.** See what the employer asks for and which of your experience answers it.
-- **Your decision.** Save a job, put it aside or reject it with a reason. You can undo it.
-- **Add a job.** Paste a link or the advert text.
-- **Translation.** AI translates an advert into English or Swedish.
+- **Matching.** See search match reasons, role and location details, and CV evidence separately. Jobs that need review remain visible in the appropriate list.
+- **Your decision.** Save a job, set it aside or reject it with a reason. You can undo decisions.
+- **Filters.** Narrow your results by location, status, level and other preferences. Additional strong matches outside the chosen area remain discoverable where relevant.
+- **Add a job.** Paste a link or advert text.
+- **Languages.** Search across supported job-title languages. Read available advert translations when translation is configured. The interface itself is available in English and Swedish.
+- **Search progress.** See which configured sources were processed, including results, verified empty responses, skipped sources and issues when the recorded evidence supports those statuses.
 
 ## Apply
 
-- **CV for the job.** Answer questions in your own words and download the CV in Word.
-- **Cover letter.** Build it from your own sentences, or let AI write it.
-- **Check before sending.** Job Finder compares your files with your own experience, and makes the PDF.
-- **I applied.** You send the application yourself, then record it here.
+- **CV for the job.** Start from your own experience, answer questions and prepare a tailored CV for download.
+- **Cover letter.** Build it from your own sentences or choose AI assistance.
+- **Check before sending.** Review documents against your recorded experience, and check the available Word and PDF outputs.
+- **Recruiter note.** Create a short note and choose whether to send it yourself.
+- **Track application.** You send the application yourself, then record it in RoboJob.
 
 ## Track
 
-- **Board.** Applied, Screening, Interview, Offer and Finished.
-- **Follow-ups.** Dates and reminders for each application.
+- **Board and list.** Applied, Screening, Interview, Offer and Finished.
+- **Follow-ups.** Dates, reminders, notes and application history.
 - **Interviews.** Dates, rounds and preparation.
-- **Job e-mails.** Job Finder can read replies from employers and suggest updates. It never sends or deletes mail.
+- **Job emails.** Optional read-only mail connections suggest updates from employer replies. RoboJob never sends or deletes mail.
 
 ## More
 
 - **Statistics.** Applications, replies and results over time.
-- **Reports.** A record of your job search, to print or save.
+- **Reports.** Search history and reports.
 - **Employers and recruiters.** Follow the ones you care about.
 - **Your experience.** Your jobs, skills, CVs and letters in one place.
 
 ## Settings
 
-- **Job sites.** Choose where Job Finder searches.
-- **AI.** None, AI on your own PC, or a cloud service such as Claude or ChatGPT with your own key.
-- **Spending.** One monthly limit for what you pay.
+- **Search sources.** Choose standard sources by country, browse manual websites and add supported sources, feeds or trusted plugins. Optional paid sites require separate approval and your own Apify account.
+- **AI.** Search and tracking can work without generative AI. Choose local AI through Ollama or LM Studio, or a supported cloud service using your own service key, including Claude, OpenAI, Gemini, Grok, Mistral, OpenRouter and compatible custom services.
+- **Spending.** Confirm manual paid search estimates and set limits for separately authorized scheduled paid searches.
 - **Appearance.** English or Swedish, dark or light.
-- **Your data.** Back up, restore, export or delete it.
+- **Your data.** Back up, restore, export or delete it. Your CV, history and settings are stored on your PC. Sending relevant CV excerpts to cloud AI requires explicit consent.
 
-[Back to the main page](../README.md)
+[Back to the main page](../README.md) · [Countries and job sites](COUNTRIES.md) · [Developer guidance](DEVELOPERS.md)

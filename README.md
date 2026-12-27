@@ -1,63 +1,117 @@
-<img src="docs/screenshots/logo.png" alt="Job Finder" width="320">
+# RoboJob
 
-# Three job sites. One search. And an app to work in.
+A complete job-search app for Windows. Find relevant jobs, understand why they fit, prepare your CV and cover letter, and keep track of the applications you send.
 
-Job Finder searches LinkedIn, Indeed, Glassdoor and many other job sites, and puts everything in one list. Then it helps you choose, apply and follow up, all in one app.
+**[Download RoboJob for Windows](https://github.com/fArGo1911/job-finder/releases/latest)** · Free app · Windows 10 or 11 · Your CV is stored on your PC
 
-**[Download for Windows](https://github.com/fArGo1911/job-finder/releases/latest)** (free, 1.0 beta, Windows 10 or 11)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/robojob-1.2.0/hero-dark.png">
+  <img alt="RoboJob dashboard" src="docs/screenshots/robojob-1.2.0/hero-light.png" width="880">
+</picture>
 
-![The Home page: new matches, reminders and applications](docs/screenshots/app-1-home.png)
+## What you get
 
-*Real screenshots from Job Finder, shown with example data.*
+- **Find more jobs.** Search standard job sites and employer career pages. Add paid LinkedIn, Indeed and Glassdoor via [RoboJob Search on Apify](https://apify.com/fargo/job-finder-search) when you choose. Source and country coverage varies.
+- **Search across languages.** Match roles across supported languages and read available translations.
+- **Understand the match.** Ranked job matches with plain reasons and separate evidence from your CV.
+- **Prepare and apply.** Tailor your CV and cover letter from your own experience and keep control of what you send.
+- **Track your progress.** Manage applications, interviews and reminders, with optional read-only email assistance. Email presets include Gmail, iCloud Mail, Yahoo Mail, Fastmail and Zoho Mail, plus compatible IMAP accounts.
+- **Choose your AI.** Search and tracking work without generative AI. Use Ollama or LM Studio locally, or choose Claude, OpenAI, Gemini, Grok, Mistral, OpenRouter or a compatible custom service using your own account.
+- **Keep control of your data.** Your CV is stored on your own PC, alongside your history and settings. If you choose cloud assistance, relevant CV excerpts are sent only with your explicit consent. You choose paid and cloud actions.
 
-## Know which jobs are worth your time
+## Measured search quality
 
-Every job gets a score, with the reason in plain words. Read the advert beside the list, then save it, put it aside or reject it.
+The RoboJob 1.2.0 candidate tested on 50fcf8ed ranked **440 fixed advert/search pairs** covering 19 countries with synthetic no-CV candidates. Local job-title model results covered all 301 eligible pairs; local generative review was off or unconfigured. The figures measure this app-ranking sample. Live retrieval and CV-personalized matching have separate measures.
 
-![Decide: scored jobs on the left, the open advert on the right](docs/screenshots/app-2-decide.png)
+| Measure | Result |
+| --- | ---: |
+| Suitable jobs retained | **83.3%** (150 of 180) |
+| Precision among jobs rated Good | **93.9%** |
+| Regular top-20 precision | **80.5%** |
+| Top-20 precision including additional jobs | **65.8%** |
+| Wrong-role jobs rated Good | **1.3%** |
+| Wrong-country jobs shown | **0%** |
+| Share of shown jobs needing manual review | **56.6%** |
 
-Open a job to see what the employer asks for, and which of your own experience answers it.
+The strict targets for suitable-job retention, regular top-20 precision and wrong-role Good matches were missed. Manual review remains high. We continue to improve and measure ranking quality.
 
-![A job: each requirement with the matching experience](docs/screenshots/app-3-requirements.png)
+## Get started
 
-## A CV and a cover letter for each job
+1. Download the latest Windows release, extract the zip and run `Install.bat`.
+2. Add your CV if you wish.
+3. Type a role, place and country, then run your first search.
 
-Answer a few questions about the job in your own words, and Job Finder adds them to a CV made for it, in Word. The cover letter comes from your own experience too, and you see where each sentence came from.
+[All features](docs/FEATURES.md) · [Countries and job sites](docs/COUNTRIES.md) · [For developers](docs/DEVELOPERS.md) · [RoboJob Search on Apify](https://apify.com/fargo/job-finder-search)
 
-![Making a CV for one job: a question from the advert, answered in your own words](docs/screenshots/app-4-cv.png)
+## Highlights
 
-## Stay on top of every application
+### Find more jobs in one search
 
-One board shows every application, from applied to offer, with interviews, tasks and follow-up dates.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/robojob-1.2.0/feature-04-sources-dark.png">
+  <img alt="Job boards, employer career pages and optional paid sites in one search" src="docs/screenshots/robojob-1.2.0/feature-04-sources-light.png" width="880">
+</picture>
 
-![Track: applications on a board](docs/screenshots/app-5-track.png)
+### Search across languages
 
-Statistics show how many employers reply, how fast, and how your search is going.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/robojob-1.2.0/feature-07-language-dark.png">
+  <img alt="Search across supported languages" src="docs/screenshots/robojob-1.2.0/feature-07-language-light.png" width="773">
+</picture>
 
-![Statistics: applications and replies per week](docs/screenshots/app-6-statistics.png)
+### Understand why a job fits
 
-## Also in the app
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/robojob-1.2.0/feature-01-scores-dark.png">
+  <img alt="See match scores and clear reasons" src="docs/screenshots/robojob-1.2.0/feature-01-scores-light.png" width="880">
+</picture>
 
-- **One search, many sites.** Standard job sites cost nothing to search. Paid sites are LinkedIn, Indeed and Glassdoor.
-- **New jobs every day.** Choose the times, and your searches run while the app is open.
-- **Your spending limit.** You see the cost of Paid sites first, and set the most you will spend in a month.
-- **AI your way.** Use AI on your own PC, Claude or ChatGPT with your own key, or no AI at all.
-- **Private.** Your CV, jobs and applications stay on your computer. A cloud AI gets your CV text only after you say yes.
-- **Across borders.** AI writes letters in English, German, French, Spanish, Dutch or Swedish, and translates adverts into English or Swedish. The app is in English and Swedish.
+### From search to application to follow-up
 
-## Install
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/robojob-1.2.0/feature-03-followup-dark.png">
+  <img alt="Track applications, interviews and reminders" src="docs/screenshots/robojob-1.2.0/feature-03-followup-light.png" width="880">
+</picture>
 
-1. Download **JobFinder.zip** from the [latest release](https://github.com/fArGo1911/job-finder/releases/latest).
-2. Right-click it, choose **Extract All**, and open the new folder.
-3. Double-click **Install.bat** and follow the steps. You need no administrator rights.
-4. Add your CV, say where you want to work, and run your first search.
+### Tailor your CV using your own experience
 
-The installer also downloads a job title model of about 1.1 GB, which helps Job Finder match job titles.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/robojob-1.2.0/feature-02-cv-dark.png">
+  <img alt="Prepare a tailored CV using your own experience" src="docs/screenshots/robojob-1.2.0/feature-02-cv-light.png" width="560">
+</picture>
 
-## Actively developed, and you can talk to me
+### Your choice of AI
 
-I keep improving Job Finder, and your ideas help decide what comes next. Found a problem, or missing something? [Write to me in Issues](https://github.com/fArGo1911/job-finder/issues). Issues are public, so leave out private details.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/robojob-1.2.0/feature-05-ai-dark.png">
+  <img alt="Choose local AI, cloud AI or no AI" src="docs/screenshots/robojob-1.2.0/feature-05-ai-light.png" width="880">
+</picture>
 
-## Read more
+### Free search, with optional paid sites
 
-[All features](docs/FEATURES.md) · [Countries and job sites](docs/COUNTRIES.md) · [The search on Apify](docs/job-finder-search.md) · [For developers](docs/DEVELOPERS.md)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/robojob-1.2.0/feature-09-paid-dark.png">
+  <img alt="Choose paid sites and confirm cost" src="docs/screenshots/robojob-1.2.0/feature-09-paid-light.png" width="260">
+</picture>
+
+### Private by design
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/robojob-1.2.0/feature-06-private-dark.png">
+  <img alt="Control your personal data and backups" src="docs/screenshots/robojob-1.2.0/feature-06-private-light.png" width="880">
+</picture>
+
+### Extend RoboJob with plugins
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/robojob-1.2.0/feature-08-plugins-dark.png">
+  <img alt="Configure trusted source plugins" src="docs/screenshots/robojob-1.2.0/feature-08-plugins-light.png" width="880">
+</picture>
+
+Pictures are actual application excerpts using invented jobs and personal data. The Swedish example uses illustrative cached translation text.
+
+## Help
+
+[Open an issue](https://github.com/fArGo1911/job-finder/issues) with your question or suggestion. Issues are public; leave out private details and credentials.
+
+The RoboJob application is free to use. Optional paid searching uses your own Apify account. Manual paid searches ask you to confirm an estimate. You can separately authorize scheduled paid searches within agreed limits. For commercial use of the RoboJob Search Actor, contact the developer.
