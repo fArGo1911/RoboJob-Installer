@@ -15,7 +15,7 @@ Free app · Windows 10 or 11 · Your CV stays on your PC · Optional paid search
 
 - **Find more jobs.** Search standard job sites and employer career pages. Add paid LinkedIn, Indeed and Glassdoor via [RoboJob Search on Apify](https://apify.com/fargo/job-finder-search) when you choose. Source and country coverage varies.
 - **Search across languages.** Match roles across supported languages and read available translations.
-- **Understand the match.** Ranked job matches with plain reasons and separate evidence from your CV.
+- **Understand the match.** See which jobs best match your search, why they match and what your CV shows.
 - **Prepare and apply.** Tailor your CV and cover letter from your own experience and keep control of what you send.
 - **Track your progress.** Manage applications, interviews and reminders, with optional read-only email assistance. Email presets include Gmail, iCloud Mail, Yahoo Mail, Fastmail and Zoho Mail, plus compatible IMAP accounts.
 - **Choose your AI.** Search and tracking work without generative AI. Use Ollama or LM Studio locally, or choose Claude, OpenAI, Gemini, Grok, Mistral, OpenRouter or a compatible custom service using your own account.
@@ -23,19 +23,19 @@ Free app · Windows 10 or 11 · Your CV stays on your PC · Optional paid search
 
 ## Measured search quality
 
-The RoboJob 1.2.0 candidate tested on 50fcf8ed ranked **440 fixed advert/search pairs** covering 19 countries with synthetic no-CV candidates. Local job-title model results covered all 301 eligible pairs; local generative review was off or unconfigured. The figures measure this app-ranking sample. Live retrieval and CV-personalized matching have separate measures.
+We tested how well RoboJob ranks jobs using **440 job advert and search combinations across 19 countries**. The test used saved adverts and job-title matching, without CVs or generative AI. These figures describe search relevance in that sample. Live results vary, and matching against your CV is assessed separately.
 
 | Measure | Result |
 | --- | ---: |
-| Suitable jobs retained | **83.3%** (150 of 180) |
-| Precision among jobs rated Good | **93.9%** |
-| Regular top-20 precision | **80.5%** |
-| Top-20 precision including additional jobs | **65.8%** |
-| Wrong-role jobs rated Good | **1.3%** |
-| Wrong-country jobs shown | **0%** |
-| Share of shown jobs needing manual review | **56.6%** |
+| Suitable jobs kept in the results | **83.3%** (150 of 180) |
+| Jobs rated Good that were suitable | **93.9%** |
+| Suitable jobs among the first 20 regular results | **80.5%** |
+| Suitable jobs among the first 20, including additional jobs | **65.8%** |
+| Unrelated roles that were incorrectly rated Good | **1.3%** |
+| Jobs shown in the wrong country | **0%** |
+| Results flagged for extra review | **56.6%** |
 
-The strict targets for suitable-job retention, regular top-20 precision and wrong-role Good matches were missed. Manual review remains high. We continue to improve and measure ranking quality.
+The results fell short of our targets for suitable jobs found, relevance of the first 20 results and unrelated jobs. We also want to reduce the need for extra review. We continue to measure and improve these results.
 
 ## Get started
 
@@ -111,7 +111,7 @@ The strict targets for suitable-job retention, regular top-20 precision and wron
   <img alt="Configure trusted source plugins" src="docs/screenshots/robojob-1.2.0/feature-08-plugins-light.png" width="880">
 </picture>
 
-Pictures are actual application excerpts using invented jobs and personal data. The Swedish example uses illustrative cached translation text.
+Screenshots show the app with example jobs and personal details. The Swedish translation is an illustrative example.
 
 ## Updates and help
 
