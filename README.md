@@ -11,6 +11,14 @@ Free app · Windows 10 or 11 · Your CV stays on your PC · Optional paid search
   <img alt="RoboJob dashboard" src="docs/screenshots/robojob-1.2.0/hero-light.png" width="880">
 </picture>
 
+## Why I built RoboJob
+
+I'm a solo developer based in Stockholm, and I'm currently looking for a job myself. I tried a number of job-search tools and couldn't find one that worked the way I wanted. I wanted a single place to search different websites, sort through jobs and keep track of my applications. So I started building RoboJob.
+
+My ambition is to make it useful for anyone looking for work, wherever they live and whatever their profession. Whether you're looking for your first job, changing careers or looking for a different level of responsibility, I want RoboJob to help you find opportunities that suit you.
+
+RoboJob has become genuinely useful in my own search. This is the first project I've made publicly available, and I hope it helps other people too. I'm still improving it as I use it, and I welcome your feedback.
+
 ## What you get
 
 - **Find more jobs.** Search standard job sites and employer career pages. Add paid LinkedIn, Indeed and Glassdoor via [RoboJob Search on Apify](https://apify.com/fargo/job-finder-search) when you choose. Source and country coverage varies.
@@ -21,21 +29,9 @@ Free app · Windows 10 or 11 · Your CV stays on your PC · Optional paid search
 - **Choose your AI.** Search and tracking work without generative AI. Use Ollama or LM Studio locally, or choose Claude, OpenAI, Gemini, Grok, Mistral, OpenRouter or a compatible custom service using your own account.
 - **Keep control of your data.** Your CV is stored on your own PC, alongside your history and settings. If you choose cloud assistance, relevant CV excerpts are sent only with your explicit consent. You choose paid and cloud actions.
 
-## Measured search quality
+## Search quality
 
-We tested how well RoboJob ranks jobs using **440 job advert and search combinations across 19 countries**. The test used saved adverts and job-title matching, without CVs or generative AI. These figures describe search relevance in that sample. Live results vary, and matching against your CV is assessed separately.
-
-| Measure | Result |
-| --- | ---: |
-| Suitable jobs kept in the results | **83.3%** (150 of 180) |
-| Jobs rated Good that were suitable | **93.9%** |
-| Suitable jobs among the first 20 regular results | **80.5%** |
-| Suitable jobs among the first 20, including additional jobs | **65.8%** |
-| Unrelated roles that were incorrectly rated Good | **1.3%** |
-| Jobs shown in the wrong country | **0%** |
-| Results flagged for extra review | **56.6%** |
-
-The results fell short of our targets for suitable jobs found, relevance of the first 20 results and unrelated jobs. We also want to reduce the need for extra review. We continue to measure and improve these results.
+I test RoboJob across different professions, countries and languages. I'm constantly working to find more suitable jobs, reduce irrelevant results and make searches faster.
 
 ## Get started
 
