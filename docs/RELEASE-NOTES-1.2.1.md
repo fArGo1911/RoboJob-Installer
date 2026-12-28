@@ -1,15 +1,15 @@
-# RoboJob 1.2.1 — draft release notes
+# RoboJob 1.2.1 — release notes
 
-**Prepared 28 December 2026.** This is the pending protected Windows update. RoboJob 1.2.0 remains the published version. The 1.2.1 release, compiled package and approved paid service must complete their final checks before publication.
+This Windows update focuses on the compiled application, reliable updates, manual job captures and optional paid searches. The official release page lists the files and checksums for this version.
 
 ## What's new
 
 - **Compiled Windows program.** The 1.2.1 Windows ZIP packages the application in compiled form. Standard search, local AI choices, applications and approved source plugins remain part of RoboJob. Personal data is kept separately from program files.
-- **Reliable updates.** The proposed 1.2.1 version identifies a new update independently of the already published 1.2.0 files. The app can recognize a newer version from the published release receipt. Check the official download and its published checksum before installing.
-- **Manual jobs.** The pending saved-job fix is designed to keep a pasted vacancy available immediately when you open Apply and tailor your CV. Final merged journey checks still need to confirm the release.
-- **Optional paid search.** The pending service update stops on explicit source refusals, keeps already returned jobs and reports when a site cannot be read. The final compatible Apify Actor build, consent and receipt checks must pass before this change is listed as released.
+- **Reliable updates.** The 1.2.1 version identifies a separate update from the 1.2.0 files. The app can recognize a newer version from the published release receipt. Check the official download and its published checksum before installing.
+- **Manual jobs.** A pasted vacancy stays available when you open Apply and tailor your CV.
+- **Optional paid search.** The paid service stops on explicit source refusals, keeps jobs already returned and reports when a site cannot be read.
 - **An older paid provider.** If your previous provider has been retired, select an approved provider and renew permission for any scheduled paid searches. Your saved jobs and receipts are kept. Results that were never recovered from the retired provider may be unavailable.
-- **Clearer help.** Installation, source coverage, plugin documentation and version history are easier to find. The graphical installer remains conditional on its separate licence notice and installation checks.
+- **Clearer help.** Installation, source coverage, plugin documentation and version history are easier to find. The graphical installer downloads its verified setup helper from its publisher when needed.
 
 ## Core features
 
@@ -21,4 +21,4 @@ The latest measured ranking snapshot predates the 1.2.1 build. The search-qualit
 
 ## Install or update
 
-When 1.2.1 is published, use the ZIP attached to its official [release page](https://github.com/fArGo1911/RoboJob-Installer/releases). Keep existing personal data and make a backup before updating. See the [installation guide](INSTALLATION.md), [features](FEATURES.md), [countries and job sites](COUNTRIES.md) and [developer/plugin guide](DEVELOPERS.md). The previous release remains in the history. Existing screenshots describe the 1.2.0 interface.
+Use the ZIP attached to the official 1.2.1 [release page](https://github.com/fArGo1911/RoboJob-Installer/releases). Keep existing personal data and make a backup before updating. See the [installation guide](INSTALLATION.md), [features](FEATURES.md), [countries and job sites](COUNTRIES.md) and [developer/plugin guide](DEVELOPERS.md). The previous release remains in the history. Existing screenshots describe the 1.2.0 interface.

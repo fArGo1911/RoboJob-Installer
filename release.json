@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "1.2.0",
-  "commit": "4e385e8780942d2b635a220db6072b72a59c16ba",
+  "version": "1.2.1",
+  "commit": "54cf81f33221d99c2d16b369aa61b5929bdc0df6",
   "installer": {
-    "name": "RoboJob-1.2.0.zip",
-    "sha256": "2a1c1e5ab457714701874cba4c5354d69335fbaddb10158e8306550e5ce44fbf"
+    "name": "RoboJob-1.2.1.zip",
+    "sha256": "b4033d0de998341d9969c047f407c9ef5b6cda450147f1a1f50d89c1b132cae1"
   }
 }

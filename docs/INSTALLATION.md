@@ -20,7 +20,7 @@ $actual = (Get-FileHash -LiteralPath $release.installer.name -Algorithm SHA256).
 $actual -eq $release.installer.sha256
 ```
 
-A result of `True` means the file matches the receipt. If you downloaded a different version or a different installer format, use the matching release checksum. If the hashes differ, download again from the official release page before running anything.
+A result of `True` means the file matches the receipt. If you downloaded a different version or installer format, use the matching release checksum. For the graphical installer, use the separate `setup-release.json` receipt attached to the same release. If the hashes differ, download again from the official release page before running anything.
 
 ## What the installer does
 
@@ -32,13 +32,13 @@ A result of `True` means the file matches the receipt. If you downloaded a diffe
 
 | Component | Approximate size | Source and purpose |
 | --- | ---: | --- |
-| Python 3.12, if needed | 30 MB for the ZIP's Python installer | [python.org](https://www.python.org/downloads/), or the Setup.exe bundled [uv](https://docs.astral.sh/uv/guides/install-python/) helper, which downloads [Python Build Standalone](https://docs.astral.sh/python-build-standalone/) from Astral on GitHub |
+| Python 3.12, if needed | 30 MB for the ZIP's Python installer | [python.org](https://www.python.org/downloads/), or the Setup.exe [uv](https://docs.astral.sh/uv/guides/install-python/) helper, downloaded from its official publisher and verified when needed, which downloads [Python Build Standalone](https://docs.astral.sh/python-build-standalone/) from Astral on GitHub |
 | Program dependencies | 60 MB for the ZIP's primary downloads | [PyPI](https://pypi.org/), packages listed in `requirements.txt`; the graphical installer uses its shipped dependency lock |
 | Job title model | 1.1 GB | [TechWolf JobBERT-v3 on Hugging Face](https://huggingface.co/TechWolf/JobBERT-v3), for matching titles locally |
 | Title model dependencies | About 230 MB; varies with the Python environment | [PyPI](https://pypi.org/), local model inference libraries |
 | Microsoft Visual C++ x64 runtime, if needed | Approximately 19 MB at the time of testing | [Official Microsoft runtime download](https://aka.ms/vc14/vc_redist.x64.exe); Windows can require administrator approval |
 
-Sizes are estimates. Existing compatible software and cached files reduce downloads. Local generative AI is a separate optional setup and can require several gigabytes more. RoboJob installs for your Windows user and does not require administrator rights for the core application; the separate Microsoft system runtime may need them.
+Sizes are estimates. Existing compatible software and cached files reduce downloads. When the graphical installer is offered, the verified official setup helper is about 19 MB and is downloaded only if needed. The ZIP continues to use Python and PyPI directly. Local generative AI is a separate optional setup and can require several gigabytes more. RoboJob installs for your Windows user and does not require administrator rights for the core application; the separate Microsoft system runtime may need them.
 
 ## Your files, privacy and connections
 
@@ -56,4 +56,4 @@ Sizes are estimates. Existing compatible software and cached files reduce downlo
 
 ## Licence and acknowledgements
 
-The licence shipped with the specific release applies to that release. The prepared RoboJob 1.2.1 distribution uses the [PolyForm Strict License 1.0.0](../LICENSE) for first-party application code. The package includes `THIRD-PARTY-LICENSES.md` and separate required notices for supplied third-party components and data. Dependencies and locally downloaded models retain their own licences. See the [developer documentation](DEVELOPERS.md) for plugin and paid-search integration.
+The licence shipped with the specific release applies to that release. The RoboJob 1.2.1 distribution uses the [PolyForm Strict License 1.0.0](../LICENSE) for first-party application code. The package includes `THIRD-PARTY-LICENSES.md` and separate required notices for supplied third-party components and data. Dependencies and locally downloaded models retain their own licences. See the [developer documentation](DEVELOPERS.md) for plugin and paid-search integration.

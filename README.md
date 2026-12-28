@@ -8,11 +8,11 @@ Free app · Windows 10 or 11 · Your CV stays on your PC · Optional paid search
 
 ## What's new / Changelog
 
-**1.2.1 — upcoming update (draft, 28 December 2026).** I'm preparing the compiled Windows package, clearer installation guidance and fixes for manual job captures and optional paid searches. These changes remain subject to the final release checks. [Read the draft 1.2.1 release notes](docs/RELEASE-NOTES-1.2.1.md).
+**RoboJob 1.2.1** — compiled Windows application, clearer installation guidance, and fixes for manual job captures and optional paid searches. [Read the 1.2.1 release notes](docs/RELEASE-NOTES-1.2.1.md).
 
 **RoboJob 1.2.0** — Job Finder became RoboJob, with a clearer search and application journey, improved multilingual matching, broader source choices and a simpler setup. Existing CVs, searches and application history are kept through an update.
 
-**1.2.0 remains the published version.** The [release page](https://github.com/fArGo1911/RoboJob-Installer/releases/latest) lists the installers that you can download today.
+The [release page](https://github.com/fArGo1911/RoboJob-Installer/releases/latest) lists the currently available installers.
 
 [Full Windows release notes and version history](https://github.com/fArGo1911/RoboJob-Installer/releases)
 
@@ -61,7 +61,7 @@ The strict targets of keeping at least 95% of suitable jobs, reaching 85% releva
 
 ## Get started
 
-1. Download the ZIP attached to the [latest published Windows release](https://github.com/fArGo1911/RoboJob-Installer/releases/latest). The published 1.2.0 file is `RoboJob-1.2.0.zip`. The planned 1.2.1 file will be `RoboJob-1.2.1.zip` after publication.
+1. Download the ZIP attached to the [latest published Windows release](https://github.com/fArGo1911/RoboJob-Installer/releases/latest). The 1.2.1 ZIP is named `RoboJob-1.2.1.zip`. The graphical installer for this release is `RoboJob-1.2.1.exe`.
 2. Extract the ZIP and run `Install.bat`. The installer shows what it needs and creates a RoboJob shortcut.
 3. Open RoboJob from your desktop or Start menu. Add your CV if you wish.
 4. Choose a role, place and country, then start your first standard search. You can connect paid search or AI later.
