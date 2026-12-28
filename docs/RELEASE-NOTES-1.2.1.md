@@ -8,6 +8,7 @@
 - **Reliable updates.** The proposed 1.2.1 version identifies a new update independently of the already published 1.2.0 files. The app can recognize a newer version from the published release receipt. Check the official download and its published checksum before installing.
 - **Manual jobs.** The pending saved-job fix is designed to keep a pasted vacancy available immediately when you open Apply and tailor your CV. Final merged journey checks still need to confirm the release.
 - **Optional paid search.** The pending service update stops on explicit source refusals, keeps already returned jobs and reports when a site cannot be read. The final compatible Apify Actor build, consent and receipt checks must pass before this change is listed as released.
+- **An older paid provider.** If your previous provider has been retired, select an approved provider and renew permission for any scheduled paid searches. Your saved jobs and receipts are kept. Results that were never recovered from the retired provider may be unavailable.
 - **Clearer help.** Installation, source coverage, plugin documentation and version history are easier to find. The graphical installer remains conditional on its separate licence notice and installation checks.
 
 ## Core features
