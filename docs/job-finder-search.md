@@ -1,6 +1,6 @@
 # RoboJob Search: the details
 
-Search LinkedIn, Indeed and Glassdoor together. The [free RoboJob app](https://github.com/fArGo1911/job-finder/releases/latest) ranks jobs against the search criteria and shows CV evidence separately on Windows.
+Search LinkedIn, Indeed and Glassdoor together. The [free RoboJob app](https://github.com/fArGo1911/RoboJob-Installer/releases/latest) ranks jobs against the search criteria and shows CV evidence separately on Windows.
 
 ![RoboJob job source choices](screenshots/robojob-1.2.0/feature-04-sources-dark.png)
 
@@ -88,7 +88,7 @@ The RoboJob desktop app also includes standard sources and user-added sources. S
 
 ## For developers
 
-Have a job search service of your own? See the [public developer guidance](DEVELOPERS.md) and use the [Connect your Actor form](https://github.com/fArGo1911/job-finder/issues/new?template=connect-actor.yml).
+Have a job search service of your own? See the [public developer guidance](DEVELOPERS.md) and use the [Connect your Actor form](https://github.com/fArGo1911/RoboJob-Installer/issues/new?template=connect-actor.yml).
 
 ## RoboJob, the app
 

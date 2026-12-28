@@ -2,7 +2,7 @@
 
 ## Connect your Actor
 
-Do you have an Apify Actor that finds jobs? [Ask to have it included in RoboJob](https://github.com/fArGo1911/job-finder/issues/new?template=connect-actor.yml). Include its documented input, output, countries, access conditions and cost. The form is public, so leave out private details and credentials.
+Do you have an Apify Actor that finds jobs? [Ask to have it included in RoboJob](https://github.com/fArGo1911/RoboJob-Installer/issues/new?template=connect-actor.yml). Include its documented input, output, countries, access conditions and cost. The form is public, so leave out private details and credentials.
 
 ## Add a job site using a plugin
 

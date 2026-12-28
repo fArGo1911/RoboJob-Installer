@@ -1,8 +1,10 @@
-# RoboJob
+# RoboJob for Windows
 
-A complete job-search app for Windows. Find relevant jobs, understand why they fit, prepare your CV and cover letter, and keep track of the applications you send.
+Find relevant jobs, understand why they fit, prepare your CV and cover letter, and keep track of your applications. This is the official public download and support page for RoboJob.
 
-**[Download RoboJob for Windows](https://github.com/fArGo1911/job-finder/releases/latest)** · Free app · Windows 10 or 11 · Your CV is stored on your PC
+**[Download RoboJob 1.2.0 for Windows](https://github.com/fArGo1911/RoboJob-Installer/releases/latest)**
+
+Free app · Windows 10 or 11 · Your CV stays on your PC · Optional paid search and AI
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/robojob-1.2.0/hero-dark.png">
@@ -37,9 +39,10 @@ The strict targets for suitable-job retention, regular top-20 precision and wron
 
 ## Get started
 
-1. Download the latest Windows release, extract the zip and run `Install.bat`.
-2. Add your CV if you wish.
-3. Type a role, place and country, then run your first search.
+1. Open the [latest Windows release](https://github.com/fArGo1911/RoboJob-Installer/releases/latest) and download `RoboJob-1.2.0.zip`.
+2. Extract the ZIP and run `Install.bat`. The installer shows what it needs and creates a RoboJob shortcut.
+3. Open RoboJob from your desktop or Start menu. Add your CV if you wish.
+4. Choose a role, place and country, then start your first standard search. You can connect paid search or AI later.
 
 [All features](docs/FEATURES.md) · [Countries and job sites](docs/COUNTRIES.md) · [For developers](docs/DEVELOPERS.md) · [RoboJob Search on Apify](https://apify.com/fargo/job-finder-search)
 
@@ -110,8 +113,10 @@ The strict targets for suitable-job retention, regular top-20 precision and wron
 
 Pictures are actual application excerpts using invented jobs and personal data. The Swedish example uses illustrative cached translation text.
 
-## Help
+## Updates and help
 
-[Open an issue](https://github.com/fArGo1911/job-finder/issues) with your question or suggestion. Issues are public; leave out private details and credentials.
+Open **Menu → About → Check for updates** in RoboJob to see whether a newer version is available. You can also download the [latest installer](https://github.com/fArGo1911/RoboJob-Installer/releases/latest).
+
+[Open an issue](https://github.com/fArGo1911/RoboJob-Installer/issues) with your question or suggestion. Issues are public; leave out private details and credentials.
 
 The RoboJob application is free to use. Optional paid searching uses your own Apify account. Manual paid searches ask you to confirm an estimate. You can separately authorize scheduled paid searches within agreed limits. For commercial use of the RoboJob Search Actor, contact the developer.
