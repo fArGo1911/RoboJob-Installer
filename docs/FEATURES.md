@@ -1,6 +1,6 @@
 # All features
 
-What you can do on each page of RoboJob 1.2.0 for Windows.
+What you can do on each page of RoboJob 1.2 for Windows.
 
 ## Home
 

@@ -1,12 +1,12 @@
 name: Connect your Actor
-description: Ask to have your Apify Actor included in Job Finder.
+description: Propose a commercial Actor partnership with RoboJob.
 title: "Connect my Actor: "
 labels: ["connect-actor"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for wanting to connect an Actor to Job Finder. Fill in what you can. Please do not put an e-mail address or other private details in this form: it is public. Leave a handle we can reply to.
+        Thanks for your interest in RoboJob. Tell me about your Actor so we can discuss a partnership. Integration requires my approval and agreed commercial terms, including revenue share, before publication. Please do not put an e-mail address or other private details in this form: it is public. Leave a handle we can reply to.
   - type: input
     id: actor-url
     attributes:
@@ -26,9 +26,9 @@ body:
   - type: input
     id: price
     attributes:
-      label: Price per 1,000 jobs
-      description: What Apify charges for 1,000 jobs, in US dollars.
-      placeholder: "0.50"
+      label: Pricing
+      description: Pricing model and typical cost per 1,000 results, in US dollars.
+      placeholder: "Pay per event, ..."
     validations:
       required: true
   - type: input
@@ -43,5 +43,5 @@ body:
     attributes:
       label: Test kit
       options:
-        - label: I agree to run the 28-test partner kit on my Actor before it is included.
+        - label: I understand that inclusion requires technical review, approval and agreed commercial terms.
           required: true

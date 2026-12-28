@@ -1,6 +1,6 @@
 # Countries and job sites
 
-RoboJob 1.2.0 offers standard source search and optional paid sites. Standard sources do not require a paid search account. Paid sites use your own Apify account. Manual paid searches ask you to confirm an estimate. You can separately authorize scheduled paid searches within agreed limits.
+RoboJob 1.2 offers standard source search and optional paid sites. Standard sources do not require a paid search account. Paid sites use your own Apify account. Manual paid searches ask you to confirm an estimate. You can separately authorize scheduled paid searches within agreed limits.
 
 The lists below describe configured coverage in the app's source catalogue. They do not measure live availability, completeness or the number of jobs in a market.
 
